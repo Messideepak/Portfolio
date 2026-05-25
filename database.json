@@ -1,0 +1,102 @@
+{
+  "profile": {
+    "name": "Deepak",
+    "title": "Full Stack Developer ",
+    "bio": "I build high-performance web applications with clean, bespoke visual aesthetics.",
+    "about": "Hello! I am a passionate software engineer specializing in building robust, interactive web applications with premium layouts. I thrive on translating complex features into clean, accessible user experiences.",
+    "email": "khanaldeepak174@gmail.com",
+    "phone": "9867503232",
+    "location": "Ghattekulo 29 ,Kathmandu ,Nepal",
+    "github": "https://github.com/Messideepak",
+    "linkedin": "",
+    "twitter": "https://twitter.com",
+    "resumeUrl": "/uploads/1779733256515-41215486.pdf"
+  },
+  "skills": [
+    {
+      "id": 1,
+      "name": "React",
+      "category": "Frontend",
+      "level": 90
+    },
+    {
+      "id": 2,
+      "name": "JavaScript (ES6+)",
+      "category": "Frontend",
+      "level": 95
+    },
+    {
+      "id": 3,
+      "name": "CSS3 / Custom Styling",
+      "category": "Frontend",
+      "level": 88
+    },
+    {
+      "id": 4,
+      "name": "Node.js / Express",
+      "category": "Backend",
+      "level": 82
+    },
+    {
+      "id": 5,
+      "name": "REST APIs",
+      "category": "Backend",
+      "level": 85
+    },
+    {
+      "id": 6,
+      "name": "Git & GitHub",
+      "category": "Tools",
+      "level": 90
+    },
+    {
+      "id": 7,
+      "name": "Spring Boot",
+      "category": "Backend",
+      "level": 90
+    },
+    {
+      "id": 8,
+      "name": "Docker",
+      "category": "Tools",
+      "level": 80
+    },
+    {
+      "id": 9,
+      "name": "Post man",
+      "category": "Tools",
+      "level": 80
+    },
+    {
+      "id": 10,
+      "name": "Swagger",
+      "category": "Tools",
+      "level": 80
+    }
+  ],
+  "experience": [],
+  "education": [
+    {
+      "id": 1,
+      "institution": "Nepal College Of Information Technology Affiliated To Pokhara  University",
+      "degree": "Bachelor In Computer Application",
+      "duration": " 2022- Present",
+      "details": "Graduated with Honors. Specialized in Software Engineering and Human-Computer Interaction."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Kiddo-Kart",
+      "description": "Kiddo Kart is an online shopping portal with the objective of providing a safe, easy, and feature-packed web-based shopping experience for children's items such as toys, clothing, and study materials",
+      "image": "",
+      "tags": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "github": "https://github.com/Messideepak/Kiddo-Kart-Frontend",
+      "demo": ""
+    }
+  ]
+}
